@@ -1,4 +1,4 @@
-import 'package:baahiTire_app/model/serviceDetailModel.dart';
+import 'package:kafaaid_data/model/serviceDetailModel.dart';
 
 class AdeegyadaModel {
   String name;

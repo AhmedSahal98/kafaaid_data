@@ -1,8 +1,8 @@
-import 'package:baahiTire_app/application/screens/favorites.dart';
+import 'package:kafaaid_data/application/screens/favorites.dart';
 import 'package:flutter/material.dart';
-import 'package:baahiTire_app/application/screens/profileScreen..dart';
-import 'package:baahiTire_app/application/screens/historyScreen.dart';
-import 'package:baahiTire_app/application/screens/homeScreen.dart';
+import 'package:kafaaid_data/application/screens/profileScreen..dart';
+import 'package:kafaaid_data/application/screens/historyScreen.dart';
+import 'package:kafaaid_data/application/screens/homeScreen.dart';
 
 class CustomNavigationBar extends StatefulWidget {
   CustomNavigationBar({super.key});

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:baahiTire_app/cubit/shirkadahaCubits.dart';
+import 'package:kafaaid_data/cubit/shirkadahaCubits.dart';
 
 class Splash_screen extends StatefulWidget {
   const Splash_screen({super.key});

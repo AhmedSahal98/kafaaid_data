@@ -2,13 +2,13 @@ import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 
-import 'package:baahiTire_app/api/firebase_api.dart';
-import 'package:baahiTire_app/application/screens/authentication/loginScreen.dart';
+import 'package:kafaaid_data/api/firebase_api.dart';
+import 'package:kafaaid_data/application/screens/authentication/loginScreen.dart';
 
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:baahiTire_app/cubit/app_cubit_logics.dart';
-import 'package:baahiTire_app/cubit/shirkadahaCubits.dart';
-import 'package:baahiTire_app/domain/repositories/shirkada_rep.dart';
+import 'package:kafaaid_data/cubit/app_cubit_logics.dart';
+import 'package:kafaaid_data/cubit/shirkadahaCubits.dart';
+import 'package:kafaaid_data/domain/repositories/shirkada_rep.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -25,7 +25,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-        title: 'baahiTire_app',
+        title: 'kafaaid_data',
         navigatorObservers: [
           FirebaseAnalyticsObserver(analytics: analytics),
         ],
