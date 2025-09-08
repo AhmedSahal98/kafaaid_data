@@ -37,20 +37,20 @@ class _HelpCenterState extends State<HelpCenter> {
           Container(
             padding: EdgeInsets.only(left: 20, right: 20),
             width: double.infinity,
-            color: const Color(0xfff5f5f5),
+            color: const Color(0xff2973B2),
             child: SafeArea(
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
                   Image.asset(
-                      width: 144, height: 120, 'assets/images/baahi.png'),
+                      width: 80, height: 80, 'assets/images/kafaaid1.png'),
                   Row(
                     children: [
                       GestureDetector(
                         onTap: () {
                           Navigator.pop(context);
                         },
-                        child: Image.asset('assets/images/arrow-u-up-left.png'),
+                        child: Image.asset('assets/images/arrow_back.png'),
                       ),
                     ],
                   ),

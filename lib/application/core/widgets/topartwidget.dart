@@ -11,12 +11,12 @@ class Topartwidget extends StatelessWidget {
     return Container(
       padding: EdgeInsets.only(left: 20, right: 20),
       width: double.infinity,
-      color: Color(0xfff5f5f5),
+      color: Color(0xff2973B2),
       child: SafeArea(
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
-            Image.asset(width: 144, height: 120, 'assets/images/baahi.png'),
+            Image.asset(width: 80, height: 80, 'assets/images/kafaaid1.png'),
             Row(
               children: [
                 GestureDetector(
@@ -43,10 +43,10 @@ class Topartwidget extends StatelessWidget {
                       ),
                     );
                   },
-                  child: Image.asset('assets/images/headphone1.jpeg'),
+                  child: Image.asset('assets/images/headphone.png'),
                 ),
                 SizedBox(width: 20),
-                Image.asset('assets/images/notif1.jpeg'),
+                Image.asset('assets/images/notif.png'),
               ],
             ),
           ],

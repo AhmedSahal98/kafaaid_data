@@ -24,7 +24,7 @@ class _Splash_screenState extends State<Splash_screen> {
   Widget build(BuildContext context) {
     SystemChrome.setSystemUIOverlayStyle(
       const SystemUiOverlayStyle(
-        statusBarColor: Color(0xfff5f5f5),
+        statusBarColor: Color(0xff2973B2),
         statusBarIconBrightness: Brightness.dark,
       ),
     );
@@ -33,9 +33,9 @@ class _Splash_screenState extends State<Splash_screen> {
       backgroundColor: Color.fromARGB(255, 253, 252, 252),
       body: Center(
         child: Image.asset(
-          'assets/images/baahi.png',
-          height: 200,
-          width: 200,
+          'assets/images/kafaaid.png',
+          height: 140,
+          width: 140,
         ),
       ),
     );
